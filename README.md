@@ -1,6 +1,6 @@
 # EduAccess — Taraz research MVP
 
-A polished Streamlit prototype for spatial educational-accessibility analysis.
+A minimal Streamlit prototype for spatial educational-accessibility analysis.
 
 ## Run locally
 
@@ -63,3 +63,8 @@ eduaccess/
     data_dictionary.csv
     pitch_deck_outline.md
 ```
+
+## Scaling the data (60+ schools, finer zones)
+
+Drop verified CSVs into `data/` and the app uses them instead of the seed sample:
+`districts.csv`, `schools.csv`, `amenities.csv` (see the `*.csv.template` files for the exact columns).
